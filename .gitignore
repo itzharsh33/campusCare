@@ -1,0 +1,16 @@
+node_modules/
+.next/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+/work/
+/attachments/
+/library-files/
+/scratch/
+/shared/

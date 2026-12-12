@@ -1,0 +1,208 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+enum Role {
+  STUDENT
+  ADMIN
+}
+enum Collection {
+  UNIVERSITY
+  PERSONAL
+}
+enum IndexingStatus {
+  PENDING
+  PROCESSING
+  COMPLETED
+  FAILED
+}
+model User {
+  id           String        @id @default(cuid())
+  name         String
+  email        String        @unique
+  passwordHash String
+  role         Role          @default(STUDENT)
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+  sessions     Session[]
+  documents    Document[]
+  plans        SupportPlan[]
+  feedback     Feedback[]
+}
+model Session {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  @@index([userId, expiresAt])
+}
+model Department {
+  id           String     @id @default(cuid())
+  name         String
+  description  String
+  email        String
+  phone        String     @default("")
+  location     String
+  workingHours String
+  isActive     Boolean    @default(true)
+  resources    Resource[]
+  documents    Document[]
+}
+model Resource {
+  id                   String              @id @default(cuid())
+  title                String
+  description          String
+  category             String
+  departmentId         String
+  department           Department          @relation(fields: [departmentId], references: [id], onDelete: Restrict)
+  eligibility          String
+  applicationProcedure String[]
+  requiredDocuments    String[]
+  isActive             Boolean             @default(true)
+  createdAt            DateTime            @default(now())
+  updatedAt            DateTime            @updatedAt
+  documents            ResourceDocument[]
+  schemes              EligibilityScheme[]
+  steps                SupportStep[]
+  feedback             Feedback[]
+  @@index([category, isActive])
+}
+model Document {
+  id              String              @id @default(cuid())
+  title           String
+  originalFileName String
+  ownerId         String?
+  owner           User?               @relation(fields: [ownerId], references: [id], onDelete: Restrict)
+  collection      Collection
+  category        String?
+  departmentId    String?
+  department      Department?          @relation(fields: [departmentId], references: [id], onDelete: SetNull)
+  storageBucket   String
+  storagePath     String
+  mimeType        String
+  fileSize        Int
+  contentHash     String
+  pageCount       Int?
+  indexingStatus  IndexingStatus       @default(PENDING)
+  indexingError   String?
+  indexingAttempt String?
+  deleting        Boolean             @default(false)
+  isPublished     Boolean             @default(false)
+  effectiveDate   DateTime?
+  createdAt       DateTime            @default(now())
+  updatedAt       DateTime            @updatedAt
+  chunks          DocumentChunk[]
+  resources       ResourceDocument[]
+  schemes         EligibilityScheme[]
+  @@unique([storageBucket, storagePath])
+  @@index([collection, ownerId, indexingStatus])
+  @@index([collection, isPublished, indexingStatus])
+}
+model DocumentChunk {
+  id             String                  @id @default(cuid())
+  documentId     String
+  document       Document                 @relation(fields: [documentId], references: [id], onDelete: Cascade)
+  chunkIndex     Int
+  content        String
+  tokenCount     Int
+  pageNumber     Int?
+  sectionHeading String?
+  embedding      Unsupported("vector(1536)")
+  createdAt      DateTime                 @default(now())
+  @@unique([documentId, chunkIndex])
+}
+model ResourceDocument {
+  resourceId String
+  documentId String
+  resource   Resource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+  document   Document @relation(fields: [documentId], references: [id], onDelete: Cascade)
+  @@id([resourceId, documentId])
+  @@index([documentId])
+}
+model EligibilityScheme {
+  id               String                @id @default(cuid())
+  title            String
+  description      String
+  resourceId       String
+  resource         Resource              @relation(fields: [resourceId], references: [id], onDelete: Restrict)
+  policyDocumentId String?
+  policyDocument   Document?             @relation(fields: [policyDocumentId], references: [id], onDelete: SetNull)
+  policyHash       String?
+  isActive         Boolean               @default(true)
+  createdAt        DateTime              @default(now())
+  updatedAt        DateTime              @updatedAt
+  questions        EligibilityQuestion[]
+  rules            EligibilityRule[]
+  @@index([resourceId])
+  @@index([policyDocumentId])
+}
+model EligibilityQuestion {
+  id           String            @id @default(cuid())
+  schemeId     String
+  scheme       EligibilityScheme @relation(fields: [schemeId], references: [id], onDelete: Cascade)
+  question     String
+  inputType    String
+  options      Json
+  displayOrder Int
+  isRequired   Boolean           @default(true)
+  rules        EligibilityRule[]
+  @@unique([schemeId, displayOrder])
+}
+model EligibilityRule {
+  id            String              @id @default(cuid())
+  schemeId      String
+  scheme        EligibilityScheme   @relation(fields: [schemeId], references: [id], onDelete: Cascade)
+  questionId    String
+  question      EligibilityQuestion @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  operator      String
+  expectedValue Json
+  explanation   String
+  ruleType      String
+  @@index([schemeId])
+}
+model SupportPlan {
+  id        String        @id @default(cuid())
+  userId    String
+  user      User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title     String
+  summary   String
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+  steps     SupportStep[]
+  feedback  Feedback[]
+  @@index([userId, updatedAt])
+}
+model SupportStep {
+  id               String      @id @default(cuid())
+  planId           String
+  plan             SupportPlan @relation(fields: [planId], references: [id], onDelete: Cascade)
+  title            String
+  description      String
+  category         String
+  displayOrder     Int
+  actions          String[]
+  resourceId       String?
+  resource         Resource?   @relation(fields: [resourceId], references: [id], onDelete: SetNull)
+  sourceReferences Json
+  isCompleted      Boolean     @default(false)
+  completedAt      DateTime?
+  @@unique([planId, displayOrder])
+}
+model Feedback {
+  id              String       @id @default(cuid())
+  userId          String
+  user            User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  resourceId      String?
+  resource        Resource?    @relation(fields: [resourceId], references: [id], onDelete: SetNull)
+  planId          String?
+  plan            SupportPlan? @relation(fields: [planId], references: [id], onDelete: SetNull)
+  rating          Int
+  optionalComment String?
+  createdAt       DateTime     @default(now())
+}

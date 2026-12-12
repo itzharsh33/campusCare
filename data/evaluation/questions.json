@@ -1,0 +1,18 @@
+[
+  {"question":"My father recently lost his job. I cannot pay my semester fees, and because of this stress I cannot concentrate on my studies.","expected":["financial_assistance_policy","semester_fee_installment_policy","academic_support_handbook","student_wellbeing_handbook"]},
+  {"question":"What proof should I prepare for an emergency hardship review?","expected":["financial_assistance_policy"]},
+  {"question":"Does emergency funding change my fee deadline?","expected":["financial_assistance_policy","semester_fee_installment_policy"]},
+  {"question":"What do I send to arrange a semester fee payment schedule?","expected":["semester_fee_installment_policy"]},
+  {"question":"Will my deadline change as soon as I submit an instalment request?","expected":["semester_fee_installment_policy"]},
+  {"question":"What GPA does the continuing student scholarship require?","expected":["scholarship_policy"]},
+  {"question":"Where can I get a study mentor, and is there a minimum GPA?","expected":["academic_support_handbook"]},
+  {"question":"How can I find a study planning workshop?","expected":["academic_support_handbook"]},
+  {"question":"I missed an assessment after an emergency. How do I ask about deferring it?","expected":["examination_policy"]},
+  {"question":"How do I request a counselling appointment?","expected":["student_wellbeing_handbook"]},
+  {"question":"What is the residence room transfer process?","expected":["hostel_accommodation_policy"]},
+  {"question":"Do I have a reserved campus room after sending an application?","expected":["hostel_accommodation_policy"]},
+  {"question":"What is the first step to ask for accessibility accommodations?","expected":["accessibility_support_policy"]},
+  {"question":"Could I meet people through a peer programme?","expected":["student_handbook"]},
+  {"question":"What is the exact value of the award for student Olympic medallists?","expected":[]},
+  {"question":"When does the university offer a guaranteed summer internship in Antarctica?","expected":[]}
+]

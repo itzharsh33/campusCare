@@ -1,0 +1,526 @@
+{
+  "departments": [
+    {
+      "id": "financial-aid",
+      "name": "Financial Aid Office",
+      "description": "Emergency assistance and bursary guidance",
+      "email": "financial-aid@northbridge.example",
+      "phone": "",
+      "location": "Student Services Centre, Room 102",
+      "workingHours": "Monday\u2013Friday, 09:00\u201317:00"
+    },
+    {
+      "id": "student-accounts",
+      "name": "Student Accounts",
+      "description": "Semester fees, payment schedules and extensions",
+      "email": "student-accounts@northbridge.example",
+      "phone": "",
+      "location": "Administration Building, Room 114",
+      "workingHours": "Monday\u2013Friday, 09:00\u201317:00"
+    },
+    {
+      "id": "academic-success",
+      "name": "Academic Success Centre",
+      "description": "Mentoring, study skills and assessment guidance",
+      "email": "academic-success@northbridge.example",
+      "phone": "",
+      "location": "Library, Level 2",
+      "workingHours": "Monday\u2013Friday, 09:00\u201317:00"
+    },
+    {
+      "id": "wellbeing",
+      "name": "Wellbeing & Counselling",
+      "description": "Counselling appointments and wellbeing support",
+      "email": "wellbeing@northbridge.example",
+      "phone": "",
+      "location": "Wellbeing Centre, Ground Floor",
+      "workingHours": "Monday\u2013Friday, 09:00\u201317:00"
+    },
+    {
+      "id": "housing",
+      "name": "Housing & Residence Life",
+      "description": "Residence applications, transfers and concerns",
+      "email": "housing@northbridge.example",
+      "phone": "",
+      "location": "Residence Office, Cedar Hall",
+      "workingHours": "Monday\u2013Friday, 09:00\u201317:00"
+    },
+    {
+      "id": "accessibility",
+      "name": "Accessibility Services",
+      "description": "Study and assessment accommodations",
+      "email": "accessibility@northbridge.example",
+      "phone": "",
+      "location": "Student Services Centre, Room 108",
+      "workingHours": "Monday\u2013Friday, 09:00\u201317:00"
+    },
+    {
+      "id": "student-life",
+      "name": "Student Life",
+      "description": "Peer connections and campus activities",
+      "email": "student-life@northbridge.example",
+      "phone": "",
+      "location": "Students\u2019 Union, Room 12",
+      "workingHours": "Monday\u2013Friday, 09:00\u201317:00"
+    }
+  ],
+  "resources": [
+    {
+      "id": "emergency-aid",
+      "title": "Emergency Financial Assistance",
+      "category": "financial",
+      "departmentId": "financial-aid",
+      "policyId": "financial_assistance_policy",
+      "description": "Short-term hardship support for enrolled students facing an unexpected loss of income or an urgent essential expense.",
+      "eligibility": "Currently enrolled students facing unexpected financial hardship can request a review. Supporting documents are needed before the review can proceed.",
+      "requiredDocuments": [
+        "Student ID",
+        "Evidence of income loss or unexpected essential expense",
+        "Brief statement of circumstances"
+      ],
+      "applicationProcedure": [
+        "Gather your supporting documents.",
+        "Email the Financial Aid Office for the hardship review form.",
+        "Return the form and documents as directed by the office."
+      ]
+    },
+    {
+      "id": "fee-instalments",
+      "title": "Semester Fee Instalments",
+      "category": "financial",
+      "departmentId": "student-accounts",
+      "policyId": "semester_fee_installment_policy",
+      "description": "Request a payment schedule or ask about a short extension before your semester fee deadline.",
+      "eligibility": "Currently enrolled students with an outstanding semester fee can request an instalment plan. Apply before the fee deadline. If the deadline has passed, ask Student Accounts about your options.",
+      "requiredDocuments": [
+        "Student ID",
+        "Current fee statement"
+      ],
+      "applicationProcedure": [
+        "Email Student Accounts before the fee deadline.",
+        "Include your fee statement and proposed instalment schedule.",
+        "Wait for written confirmation before assuming the deadline or balance has changed."
+      ]
+    },
+    {
+      "id": "continuing-scholarship",
+      "title": "Continuing Student Scholarship",
+      "category": "financial",
+      "departmentId": "financial-aid",
+      "policyId": "scholarship_policy",
+      "description": "Merit-based support for continuing students, assessed separately from emergency hardship assistance.",
+      "eligibility": "Continuing students with a cumulative GPA of at least 3.40 on the 4.00 scale can apply during the published scholarship cycle.",
+      "requiredDocuments": [
+        "Academic transcript",
+        "Student ID"
+      ],
+      "applicationProcedure": [
+        "Ask Financial Aid for the current application window.",
+        "Submit the transcript and application during that window."
+      ]
+    },
+    {
+      "id": "academic-mentoring",
+      "title": "Academic Mentoring",
+      "category": "academic",
+      "departmentId": "academic-success",
+      "policyId": "academic_support_handbook",
+      "description": "Meet with a mentor to create a realistic study plan and reconnect with coursework.",
+      "eligibility": "All currently enrolled students can request academic mentoring. There is no minimum GPA requirement.",
+      "requiredDocuments": [
+        "Student ID"
+      ],
+      "applicationProcedure": [
+        "Email the Academic Success Centre to request a mentoring session.",
+        "Share the courses or study habits you would like to work on."
+      ]
+    },
+    {
+      "id": "study-skills",
+      "title": "Study Skills Workshops",
+      "category": "academic",
+      "departmentId": "academic-success",
+      "policyId": "academic_support_handbook",
+      "description": "Practical sessions on planning, focus, and preparing for assessments.",
+      "eligibility": "Workshops are open to currently enrolled students, subject to availability.",
+      "requiredDocuments": [],
+      "applicationProcedure": [
+        "Ask the Academic Success Centre for the workshop timetable.",
+        "Register for an available session."
+      ]
+    },
+    {
+      "id": "assessment-support",
+      "title": "Assessment & Exam Support",
+      "category": "academic",
+      "departmentId": "academic-success",
+      "policyId": "examination_policy",
+      "description": "Ask about extensions or deferred assessments when circumstances affect your studies.",
+      "eligibility": "Enrolled students can request a review. Course-specific requirements apply and any adjustment must be confirmed in writing.",
+      "requiredDocuments": [
+        "Course and assessment details",
+        "Supporting evidence if requested"
+      ],
+      "applicationProcedure": [
+        "Contact the Academic Success Centre as soon as you can.",
+        "Ask which request form applies to your assessment."
+      ]
+    },
+    {
+      "id": "resit-back-exam-support",
+      "title": "Resit & Back Examination Support",
+      "category": "academic",
+      "departmentId": "academic-success",
+      "policyId": "resit_back_exam_policy",
+      "description": "Understand the next steps after not passing a subject and ask which resit, supplementary, or repeat-assessment route applies.",
+      "eligibility": "The available route depends on the subject, result, programme rules, and current examination schedule. Confirmation is required.",
+      "requiredDocuments": [
+        "Student ID",
+        "Subject name and course code",
+        "Result notice or transcript"
+      ],
+      "applicationProcedure": [
+        "Check the result notice and current course instructions.",
+        "Contact the Academic Success Centre to ask which route applies.",
+        "Check the examination timetable and any registration deadline.",
+        "Submit the required form and keep written confirmation."
+      ]
+    },
+    {
+      "id": "counselling",
+      "title": "Student Counselling",
+      "category": "wellbeing",
+      "departmentId": "wellbeing",
+      "policyId": "student_wellbeing_handbook",
+      "description": "Confidential appointments with a qualified university counsellor for students who are feeling overwhelmed.",
+      "eligibility": "Currently enrolled students can request an initial appointment.",
+      "requiredDocuments": [],
+      "applicationProcedure": [
+        "Email or visit Wellbeing & Counselling to ask for an appointment.",
+        "For immediate danger, contact local emergency services rather than waiting for a campus appointment."
+      ]
+    },
+    {
+      "id": "wellbeing-checkin",
+      "title": "Wellbeing Check-in",
+      "category": "wellbeing",
+      "departmentId": "wellbeing",
+      "policyId": "student_wellbeing_handbook",
+      "description": "A first conversation about campus wellbeing support and the options available to you.",
+      "eligibility": "Currently enrolled students may request a check-in.",
+      "requiredDocuments": [],
+      "applicationProcedure": [
+        "Contact Wellbeing & Counselling to ask about the next available check-in."
+      ]
+    },
+    {
+      "id": "wellbeing-self-care",
+      "title": "Wellbeing Self-Care and Support",
+      "category": "wellbeing",
+      "departmentId": "wellbeing",
+      "policyId": "wellbeing_self_care_guide",
+      "description": "Practical low-risk focus and stress practices, plus routes to wellbeing support when difficulties persist.",
+      "eligibility": "General self-care guidance is available to all signed-in students. Currently enrolled students can request a wellbeing check-in.",
+      "requiredDocuments": [],
+      "applicationProcedure": [
+        "Try one small self-care practice, such as a short walk, gentle stretch, slow breathing, or a planned study break.",
+        "Contact Wellbeing & Counselling if stress, low mood, sleep problems, or difficulty concentrating keeps affecting daily life or study."
+      ]
+    },
+    {
+      "id": "residence-assistance",
+      "title": "Campus Accommodation Support",
+      "category": "accommodation",
+      "departmentId": "housing",
+      "policyId": "hostel_accommodation_policy",
+      "description": "Find help with applying for a room, changing rooms, or raising a residence concern.",
+      "eligibility": "Enrolled students can apply for campus housing. Room changes depend on availability and review.",
+      "requiredDocuments": [
+        "Student ID",
+        "Current room details for transfer requests"
+      ],
+      "applicationProcedure": [
+        "Contact the Residence Office for an application or room transfer form.",
+        "Report urgent physical hazards to on-site staff."
+      ]
+    },
+    {
+      "id": "peer-connections",
+      "title": "Peer Connections Programme",
+      "category": "social",
+      "departmentId": "student-life",
+      "policyId": "student_handbook",
+      "description": "Connect with trained student volunteers and learn about campus groups and activities.",
+      "eligibility": "The programme is open to currently enrolled students.",
+      "requiredDocuments": [],
+      "applicationProcedure": [
+        "Email Student Life for the peer connections interest form."
+      ]
+    },
+    {
+      "id": "accessibility-accommodations",
+      "title": "Accessibility Accommodations",
+      "category": "accessibility",
+      "departmentId": "accessibility",
+      "policyId": "accessibility_support_policy",
+      "description": "Request individual accommodations for classes and assessments or discuss barriers to access.",
+      "eligibility": "Currently enrolled students experiencing an accessibility barrier can request a consultation. Accessibility Services will confirm the evidence needed for formal accommodations.",
+      "requiredDocuments": [
+        "Student ID",
+        "Supporting documentation if requested"
+      ],
+      "applicationProcedure": [
+        "Email Accessibility Services to request a confidential consultation.",
+        "Discuss the barriers and options with an adviser."
+      ]
+    },
+    {
+      "id": "campus-service-directory",
+      "title": "Student Services Directory",
+      "category": "social",
+      "departmentId": "student-life",
+      "policyId": "department_directory",
+      "description": "Find the office that handles your question and learn when it is open.",
+      "eligibility": "Contact information is available to all signed-in campus users.",
+      "requiredDocuments": [],
+      "applicationProcedure": [
+        "Open Help & Contacts and choose the department relevant to your question."
+      ]
+    }
+  ],
+  "policies": [
+    {
+      "id": "financial_assistance_policy",
+      "title": "Financial Assistance Policy",
+      "category": "financial",
+      "departmentId": "financial-aid",
+      "effectiveDate": "2026-09-01",
+      "file": "financial_assistance_policy.txt"
+    },
+    {
+      "id": "semester_fee_installment_policy",
+      "title": "Semester Fee Instalment Policy",
+      "category": "financial",
+      "departmentId": "student-accounts",
+      "effectiveDate": "2026-09-01",
+      "file": "semester_fee_installment_policy.txt"
+    },
+    {
+      "id": "scholarship_policy",
+      "title": "Continuing Student Scholarship Policy",
+      "category": "financial",
+      "departmentId": "financial-aid",
+      "effectiveDate": "2026-09-01",
+      "file": "scholarship_policy.txt"
+    },
+    {
+      "id": "academic_support_handbook",
+      "title": "Academic Support Handbook",
+      "category": "academic",
+      "departmentId": "academic-success",
+      "effectiveDate": "2026-09-01",
+      "file": "academic_support_handbook.txt"
+    },
+    {
+      "id": "student_wellbeing_handbook",
+      "title": "Student Wellbeing Handbook",
+      "category": "wellbeing",
+      "departmentId": "wellbeing",
+      "effectiveDate": "2026-09-01",
+      "file": "student_wellbeing_handbook.txt"
+    },
+    {
+      "id": "wellbeing_self_care_guide",
+      "title": "Wellbeing Self-Care and Support Guide",
+      "category": "wellbeing",
+      "departmentId": "wellbeing",
+      "effectiveDate": "2026-09-01",
+      "file": "wellbeing_self_care_guide.txt"
+    },
+    {
+      "id": "hostel_accommodation_policy",
+      "title": "Hostel & Accommodation Policy",
+      "category": "accommodation",
+      "departmentId": "housing",
+      "effectiveDate": "2026-09-01",
+      "file": "hostel_accommodation_policy.txt"
+    },
+    {
+      "id": "accessibility_support_policy",
+      "title": "Accessibility Support Policy",
+      "category": "accessibility",
+      "departmentId": "accessibility",
+      "effectiveDate": "2026-09-01",
+      "file": "accessibility_support_policy.txt"
+    },
+    {
+      "id": "student_handbook",
+      "title": "Student Handbook",
+      "category": "social",
+      "departmentId": "student-life",
+      "effectiveDate": "2026-09-01",
+      "file": "student_handbook.txt"
+    },
+    {
+      "id": "department_directory",
+      "title": "Department Directory",
+      "category": "social",
+      "departmentId": "student-life",
+      "effectiveDate": "2026-09-01",
+      "file": "department_directory.txt"
+    },
+    {
+      "id": "examination_policy",
+      "title": "Examination & Assessment Policy",
+      "category": "academic",
+      "departmentId": "academic-success",
+      "effectiveDate": "2026-09-01",
+      "file": "examination_policy.txt"
+    },
+    {
+      "id": "resit_back_exam_policy",
+      "title": "Resit and Back Examination Policy",
+      "category": "academic",
+      "departmentId": "academic-success",
+      "effectiveDate": "2026-09-01",
+      "file": "resit_back_exam_policy.txt"
+    }
+  ],
+  "schemes": [
+    {
+      "id": "emergency-financial-assistance",
+      "resourceId": "emergency-aid",
+      "policyDocumentId": "financial_assistance_policy",
+      "title": "Emergency Financial Assistance",
+      "description": "Short-term hardship support for enrolled students facing an unexpected loss of income or an urgent essential expense.",
+      "questions": [
+        {
+          "id": "enrolled",
+          "question": "Are you currently enrolled at Northbridge University?",
+          "inputType": "boolean",
+          "options": [],
+          "isRequired": true,
+          "operator": "equals",
+          "expectedValue": true,
+          "explanation": "Current university enrolment",
+          "ruleType": "condition"
+        },
+        {
+          "id": "hardship",
+          "question": "Are you experiencing unexpected financial hardship?",
+          "inputType": "boolean",
+          "options": [],
+          "isRequired": true,
+          "operator": "equals",
+          "expectedValue": true,
+          "explanation": "Unexpected financial hardship",
+          "ruleType": "condition"
+        },
+        {
+          "id": "documents",
+          "question": "Do you have documents to support your request?",
+          "inputType": "boolean",
+          "options": [],
+          "isRequired": true,
+          "operator": "equals",
+          "expectedValue": true,
+          "explanation": "Evidence of income loss or unexpected essential expenses",
+          "ruleType": "evidence"
+        }
+      ]
+    },
+    {
+      "id": "semester-fee-instalments",
+      "resourceId": "fee-instalments",
+      "policyDocumentId": "semester_fee_installment_policy",
+      "title": "Semester Fee Instalments",
+      "description": "Request a payment schedule or ask about a short extension before your semester fee deadline.",
+      "questions": [
+        {
+          "id": "enrolled",
+          "question": "Are you currently enrolled at Northbridge University?",
+          "inputType": "boolean",
+          "options": [],
+          "isRequired": true,
+          "operator": "equals",
+          "expectedValue": true,
+          "explanation": "Current university enrolment",
+          "ruleType": "condition"
+        },
+        {
+          "id": "outstanding",
+          "question": "Do you have an outstanding semester fee?",
+          "inputType": "boolean",
+          "options": [],
+          "isRequired": true,
+          "operator": "equals",
+          "expectedValue": true,
+          "explanation": "Outstanding semester fee",
+          "ruleType": "condition"
+        },
+        {
+          "id": "deadline",
+          "question": "Is your semester fee deadline still ahead?",
+          "inputType": "boolean",
+          "options": [],
+          "isRequired": true,
+          "operator": "equals",
+          "expectedValue": true,
+          "explanation": "Request before the fee deadline",
+          "ruleType": "condition"
+        }
+      ]
+    },
+    {
+      "id": "academic-mentoring",
+      "resourceId": "academic-mentoring",
+      "policyDocumentId": "academic_support_handbook",
+      "title": "Academic Mentoring",
+      "description": "Meet with a mentor to create a realistic study plan and reconnect with coursework.",
+      "questions": [
+        {
+          "id": "enrolled",
+          "question": "Are you currently enrolled at Northbridge University?",
+          "inputType": "boolean",
+          "options": [],
+          "isRequired": true,
+          "operator": "equals",
+          "expectedValue": true,
+          "explanation": "Current university enrolment",
+          "ruleType": "condition"
+        }
+      ]
+    },
+    {
+      "id": "accessibility-accommodations",
+      "resourceId": "accessibility-accommodations",
+      "policyDocumentId": "accessibility_support_policy",
+      "title": "Accessibility Accommodations",
+      "description": "Request individual accommodations for classes and assessments or discuss barriers to access.",
+      "questions": [
+        {
+          "id": "enrolled",
+          "question": "Are you currently enrolled at Northbridge University?",
+          "inputType": "boolean",
+          "options": [],
+          "isRequired": true,
+          "operator": "equals",
+          "expectedValue": true,
+          "explanation": "Current university enrolment",
+          "ruleType": "condition"
+        },
+        {
+          "id": "barrier",
+          "question": "Are you experiencing a barrier to accessing classes or assessments?",
+          "inputType": "boolean",
+          "options": [],
+          "isRequired": true,
+          "operator": "equals",
+          "expectedValue": true,
+          "explanation": "Current accessibility barrier",
+          "ruleType": "condition"
+        }
+      ]
+    }
+  ]
+}

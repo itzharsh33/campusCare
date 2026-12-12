@@ -1,0 +1,48 @@
+# Department Directory
+
+Northbridge University · Fictional demonstration policy · Effective 2026-09-01.
+
+## Student Services Directory
+
+Find the office that handles your question and learn when it is open.
+
+## Eligibility
+
+Contact information is available to all signed-in campus users.
+
+## Required documents
+
+No documents are needed for the initial enquiry.
+
+## How to apply
+
+1. Open Help & Contacts and choose the department relevant to your question.
+
+## Contact
+
+Student Life · student-life@northbridge.example · Students’ Union, Room 12 · Monday–Friday, 09:00–17:00.
+
+## Financial Aid Office
+Emergency assistance and bursary guidance. financial-aid@northbridge.example · Student Services Centre, Room 102 · Monday–Friday, 09:00–17:00.
+
+## Student Accounts
+Semester fees, payment schedules and extensions. student-accounts@northbridge.example · Administration Building, Room 114 · Monday–Friday, 09:00–17:00.
+
+## Academic Success Centre
+Mentoring, study skills and assessment guidance. academic-success@northbridge.example · Library, Level 2 · Monday–Friday, 09:00–17:00.
+
+## Wellbeing & Counselling
+Counselling appointments and wellbeing support. wellbeing@northbridge.example · Wellbeing Centre, Ground Floor · Monday–Friday, 09:00–17:00.
+
+## Housing & Residence Life
+Residence applications, transfers and concerns. housing@northbridge.example · Residence Office, Cedar Hall · Monday–Friday, 09:00–17:00.
+
+## Accessibility Services
+Study and assessment accommodations. accessibility@northbridge.example · Student Services Centre, Room 108 · Monday–Friday, 09:00–17:00.
+
+## Student Life
+Peer connections and campus activities. student-life@northbridge.example · Students’ Union, Room 12 · Monday–Friday, 09:00–17:00.
+
+## Limitations
+
+The destinations and email addresses below are fictional examples for the prototype.
